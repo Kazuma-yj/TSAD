@@ -51,3 +51,7 @@ with torch.inference_mode():
 
 print(tuple(reconstruction.shape))  # (2, 100, 5)
 ```
+
+## Benchmark datasets
+
+The preprocessed PSM and SMD arrays are available in the [`datasets/` directory](datasets/README.md), with upstream licenses and SHA-256 checksums.

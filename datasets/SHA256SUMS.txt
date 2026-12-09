@@ -1,0 +1,2 @@
+06ff5bc3fac12b61f18d713ec07b37dcd8cc3668b05dc0c95d8b7430bee18a43  hitrad-psm-processed.zip
+6604223d24fe7df25581fba5544610fa07354c294bc54477f4a43ee2790248f9  hitrad-smd-processed.zip
